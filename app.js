@@ -4,3 +4,4 @@ console.log(email);
 // task3
 let text = "Hello world!"
 console.log(text.includes("world!"));
+
