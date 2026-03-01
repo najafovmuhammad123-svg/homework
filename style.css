@@ -145,14 +145,14 @@ body{
 }
 .g1, .g2{
     display: flex;
-    gap: 30px;
+    gap: 80px;
     justify-self: center;
 }
 
 .card {
   background: #fff;
   border-radius: 6px;
-  overflow: hidden;
+  
   box-shadow: 0 10px 25px rgba(0,0,0,0.08);
   transition: all 0.3s ease;
   width: 400px;
@@ -165,9 +165,10 @@ body{
 }
 
 .card-img img {
-  width: 100%;
+  width: 420px;
   height: 220px;
   object-fit: cover;
+  border-radius: 6px;
 }
 
 .card-body {
